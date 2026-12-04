@@ -1,5 +1,44 @@
 ## Unreleased
 
+## 1.0.1
+
+- Changed the name to `Trigger Animations Trove`
+
+## 1.0.0
+
+_Initial release_
+
+- **Animations**
+  - **New**
+    - Blur, Identify Magic, Shared Rage (@ChasarooniZ 🥳 200th Animation )
+  - **Updated**
+    - Handler: Attack Roll _adds better handling for strike Rule Elements_ (@ChasarooniZ)
+    - Rage _Lowered the volume_ (@ChasarooniZ)
+    - Treat Wounds _Lowered the volume_ (@ChasarooniZ)
+- **New**
+  - Added a button to the settings to let you force enable all animation triggers
+- **Updated**
+  - Updated all Animation Templates to use new EZ Nodes (thanks Vauxs)
+  - `Animation Templates` for Templates have been consolidated down to `Template (Burst/Cone/Emanation/Line)` and `Template (Double Cone)`
+  - Bumped minimum `Sequencer` version to `4.3.1`
+  - Bumped minimum `Trigger Engine` version to `1.38.0`
+  - Bumped minimum `Trigger Animations` version to `1.0.0` 🥳
+
+## 0.13.4
+
+- **Animations**
+  - **New**
+    - Taunt, Hunt Prey (@ChasarooniZ)
+  - **Updated**
+    - Recall Knowledge _Fixed to be once per Hour_ (@ChasarooniZ)
+
+## 0.13.3
+
+- **Updated**
+  - Updated `Enable Triggers Message`
+    - Format better matching sequencer and Trigger Animations
+    - Now consolidates everything down to one message (for both triggers and animations)
+
 ## 0.13.2
 
 - **Animations**

@@ -21,8 +21,10 @@
   - [PF2e](#pf2e)
     - [Class Features](#class-features)
       - [Barbarian](#barbarian)
+    - [Guardian](#guardian)
       - [Kineticist](#kineticist)
     - [Investigator](#investigator)
+    - [Ranger](#ranger)
       - [Rogue](#rogue)
       - [Runesmith](#runesmith)
     - [Spells](#spells)
@@ -113,6 +115,10 @@
 
 - Rage 🔊🆓 (✍🏼 @Chasarooni)
 
+### Guardian
+
+- Taunt 🔊🆓✅ (✍🏼 @Chasarooni)
+
 #### Kineticist
 
 - Elemental Blast 🔊🆓✅ (✍🏼 @Chasarooni)
@@ -121,6 +127,10 @@
 
 - Devise a Strategem 🔊🆓 (✍🏼 @Chasarooni)
 - Strategic Strike 🔊🆓✅ (✍🏼 @Chasarooni)
+
+### Ranger
+
+- Hunt Prey 🔊🆓✅ (✍🏼 @Chasarooni)
 
 #### Rogue
 
@@ -204,6 +214,7 @@
 #### 2nd Rank Spells
 
 - Blazing Bolt 🔊🆓 (✍🏼 @Chasarooni)
+- Blur 🔊🆓✅ (✍🏼 @Chasarooni)
 - Darkness 🔊🆓✅ (✍🏼 @Suldrun45)
 - Entangling Vine 🔊🆓✅ (✍🏼 @Suldrun45)
 - Laughing Fit 🔊🆓✅ (✍🏼 @Chasarooni)
@@ -260,6 +271,7 @@
 ### Basic Actions
 
 - Grapple 🔊🆓✅ (✍🏼 @Chasarooni)
+- Identify Magic 🔊🆓✅ (✍🏼 @Chasarooni)
 - Raise a Shield 🔇🆓✅ (✍🏼 @Chasarooni)
 - Recall Knowledge 🔊🆓✅ (✍🏼 @Chasarooni)
 - Shove 🔊🆓✅ (✍🏼 @Chasarooni)
@@ -329,6 +341,7 @@
 ##### Barbarian
 
 - Renewed Vigor 🔊🆓✅ (✍🏼 @Chasarooni)
+- Share Rage 🔊🆓✅ (✍🏼 @Chasarooni)
 
 ##### Fighter
 
