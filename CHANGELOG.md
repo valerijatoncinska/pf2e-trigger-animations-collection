@@ -1,8 +1,20 @@
 ## Unreleased
 
+## 1.1.0
+
 - **Animations**
+  - **New**
+    - (Chasarooni) Polar Ray, Translocate, Dimension Door, Massacre, Demoralize, Intimidating Glare, Body, Icicle, Stinger, Temple Bell, See Invisibility, See the Unseen, Harmonize Self, Wholeness of Body, Disruptive Stance, Fire Breath, See the Unseen
   - **Updated**
-  - (Chasarooni) Befuddle _Fixed sound file_
+    - (Chasarooni) Befuddle _Fixed sound file_
+    - (Chasarooni) Rage _Actually included changes from `1.0.0` release_
+    - (Chasarooni, 🐛 Michael-B-23) Bless _Uses system agnostic flags to check some data_
+    - (Chasarooni) Tumble Through _Reworked entirely to have the token actually tumble through the token_
+- **New**
+  - Added a warning for when the user is missing a `JB2a`
+  - Added a new `Animation Template` for `Teleport`
+- **Updated**
+  - Updated Triggers flag location ~~`flags.pf2e`~~ -> `flags.system` to better support the sf2e system (🐛 @Michael-B-23)
 
 ## 1.0.1
 
